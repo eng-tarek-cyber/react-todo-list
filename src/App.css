@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+.iconButton {
+  transition: all 0.2s !important;
+}
+.iconButton:hover {
+  background-color: #c5c5c5 !important;
+  box-shadow: 0px 7px 7px rgba(0, 0, 0, 0.4);
+}
+.toDocard {
+  transition: all 0.3s ease !important;
+}
+.toDocard:hover {
+  padding-bottom: 10px;
+  padding-top: 10px;
+  box-shadow: 0px 7px 7px rgba(0, 0, 0, 0.4);
+}
+/* {custom font} */
+@font-face {
+  font-family: tarek;
+  src: url(/public/fonts/Alexandria-VariableFont_wght.ttf);
+}
+/* {custom font} */
